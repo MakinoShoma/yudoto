@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="920" viewBox="0 0 800 920">
+<defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#363e49"/><stop offset="1" stop-color="#89959c"/></linearGradient></defs>
+<rect width="800" height="920" fill="url(#wall)"/>
+<path fill="#242832" d="M0 0H800L520 310H280Z"/>
+<path fill="#c1c9d0" d="M280 0h240l-50 140H330Z"/>
+<path fill="#505967" d="M0 920 280 640h240l280 280Z"/>
+<path fill="#6a737b" d="M280 310h240v330H280Z"/>
+<path fill="#3c464e" d="M310 372h180v268H310ZM60 390l138-20v352L60 860ZM740 390l-138-20v352l138 138Z"/>
+<path stroke="#879198" stroke-width="9" d="M203 0v180M597 0v180M400 372v268"/>
+<g fill="#f4f6f5" stroke="#899196" stroke-width="9"><rect x="113" y="160" width="180" height="180" rx="5"/><rect x="507" y="160" width="180" height="180" rx="5"/></g>
+<g fill="#07a650"><path id="a" d="M130 233l65-50v31h77v38h-77v31Z"/><use href="#a" transform="translate(800 0) scale(-1 1)"/><rect x="245" y="294" width="28" height="30"/><rect x="527" y="294" width="28" height="30"/></g>
+</svg>
